@@ -49,3 +49,13 @@ socialLoginLayout.isHidden = true
 ```
 
 10. Replace [custom images for institute](https://github.com/testpress/ios-app/wiki/Custom-images-for-institutes).
+
+Check this diff for further clarification https://github.com/testpress/ios-app/compare/ariseacademy
+
+## Additional changes needed for white labeled institutes
+
+1. Update the `Team` under `Signing` if needs to change the developer name.
+
+2. Update the facebook app id in `FacebookAppID` key and `URL Schemes` under `URL types` on `Info.plist`
+
+Check this diff for further clarification https://github.com/testpress/ios-app/compare/mathiit
